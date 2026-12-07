@@ -1,0 +1,21 @@
+{
+  "name": "humanize-tt",
+  "owner": {
+    "name": "proxima812",
+    "url": "https://github.com/proxima812"
+  },
+  "metadata": {
+    "description": "Установка humanize-tt как плагина Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "humanize-tt",
+      "source": "./",
+      "description": "Переписывает текст на татарском языке так, чтобы он читался как написанный человеком, и сохраняет смысл и факты.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["tatar", "tatar-language", "writing", "editing", "humanize", "style"],
+      "category": "productivity"
+    }
+  ]
+}
