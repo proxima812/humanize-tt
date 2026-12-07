@@ -1,0 +1,26 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Редакторы
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (на случай локальных проверок)
+node_modules/
+
+# Секреты и локальные настройки
+.env
+.env.*
+.claude/settings.local.json
+
+# Временные результаты прогонов
+/out/
+/tmp/
