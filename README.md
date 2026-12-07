@@ -38,6 +38,8 @@ humanize-tt собирает такие приметы для татарског
 - [harshaneel/humanize](https://github.com/harshaneel/humanize) (MIT, © 2026 Harshaneel Gokhale): проверка черновика подсчётом, отдельный скилл-диагност, регрессионные сценарии.
 - [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), страница проекта WikiProject AI Cleanup.
 
+Что именно мы берём у обоих проектов, что адаптируем и что оставляем, разобрано в [docs/research/reference-analysis.md](docs/research/reference-analysis.md).
+
 ## Лицензия
 
 MIT, см. [LICENSE](LICENSE). Условия для частей, взятых из других проектов, описаны в [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
