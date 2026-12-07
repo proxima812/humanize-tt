@@ -1,0 +1,45 @@
+name: Проблема с правкой
+description: Скилл оставил примету, изменил факт, испортил нормальный текст или ошибся в татарском.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Что пошло не так
+      options:
+        - Примета осталась
+        - Факт потерян, изменён или добавлен
+        - Испорчен нормальный текст
+        - Ошибка в татарском (грамматика, орфография, слово)
+        - Изменилась письменность или регистр
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Исходный текст
+      description: Текст, который вы дали скиллу. Уберите личные данные.
+    validations:
+      required: true
+  - type: textarea
+    id: call
+    attributes:
+      label: Как вызывали
+      description: Агент, модель и запрос дословно.
+      placeholder: "Claude Code, Opus 5.5: /humanize-tt и вставленный текст"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Что вернул скилл
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Как должно быть
+      description: Процитируйте неверное место и напишите, как написал бы внимательный носитель языка. Укажите примету из каталога, если знаете.
+    validations:
+      required: true

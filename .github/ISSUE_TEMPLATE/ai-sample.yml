@@ -1,0 +1,50 @@
+name: Пример ИИ-текста
+description: Текст на татарском, который написала модель. Из таких примеров собирается каталог примет.
+labels: ["data"]
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: Текст
+      description: Ответ модели целиком. Уберите личные данные.
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Модель
+      placeholder: "Например: GPT, Claude, Gemini, YandexGPT, GigaChat и версия, если известна"
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Запрос
+      description: Что вы попросили у модели, если помните.
+  - type: dropdown
+    id: register
+    attributes:
+      label: Жанр
+      options:
+        - Новость
+        - Справочная статья, Википедия
+        - Пост в соцсетях
+        - Письмо
+        - Официальный текст
+        - Сообщение в чате
+        - Художественный текст
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: human
+    attributes:
+      label: Как написал бы человек
+      description: Необязательно. Если татарский для вас родной, перепишите текст или отметьте, что в нём звучит неестественно.
+  - type: checkboxes
+    id: license
+    attributes:
+      label: Разрешение
+      options:
+        - label: Текст можно добавить в репозиторий под лицензией MIT как пример или тест.
+          required: true

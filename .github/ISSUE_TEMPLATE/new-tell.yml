@@ -1,0 +1,24 @@
+name: Новая примета
+description: Признак ИИ-текста на татарском, которого нет в каталоге.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: Пример
+      description: Настоящий текст с приметой. Укажите модель, если знаете. Уберите личные данные.
+    validations:
+      required: true
+  - type: textarea
+    id: human
+    attributes:
+      label: Как написал бы человек
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Почему это новая примета
+      description: Назовите ближайшую примету из docs/research/tatar-tells-draft.md и объясните, чем эта отличается. Чаще всего новая примета укладывается в существующую.
+    validations:
+      required: true
