@@ -8,6 +8,7 @@
 - **Модели:** Claude Opus 5.5, Claude Sonnet 5.5, Claude Fable 5.2, Claude Haiku 5.5 и GPT-6.2-Astra, GPT-6.2-Sol, GPT-6-Luna. Другие провайдеры с этой машины сейчас недоступны.
 - **Объём:** один ответ на каждое сочетание «задание × язык запроса × модель», всего 168.
 - **Ответы:** `model-outputs/round-01/outputs.jsonl`, по одной записи JSON на строку. Для чтения те же ответы разложены по заданиям в `model-outputs/round-01/by-task/`.
+- **Подсчёт примет:** `model-outputs/round-01/stats.md`; выводы — в [docs/research/round-01-first-look.md](../docs/research/round-01-first-look.md).
 
 ### Как получены ответы
 
